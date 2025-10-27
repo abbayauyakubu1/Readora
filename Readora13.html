@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order Review - Readora</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<style>
+   /* RESET & BASE */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f9fafc;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* HEADER */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 25px;
+  background-color: white;
+  border-bottom: 2px solid #e0dbdd;
+}
+
+header h2 {
+  color: #007bff;
+  margin: 0;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 1em;
+}
+
+nav ul li {
+  position: relative;
+  cursor: pointer;
+}
+
+nav ul li.active::after {
+  content: '';
+  position: absolute;
+  bottom: -5px;
+  left: 0;
+  width: 100%;
+  border-bottom: 3px solid #007bff;
+}
+
+/* MAIN */
+main {
+  padding: 20px;
+}
+
+h3 {
+  color: #007bff;
+  font-size: 1.8em;
+  margin-bottom: 20px;
+}
+
+h4 {
+  color: #007bff;
+  font-size: 1.3em;
+  margin-bottom: 20px;
+}
+
+h5 {
+  font-size: 18px;
+  margin-bottom: 15px;
+}
+
+/* ORDER SECTION */
+.order-container {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.box {
+  background: white;
+  padding: 20px;
+  width: 60%;
+  border-radius: 6px;
+  box-shadow: 0 0 8px rgba(0,0,0,0.1);
+}
+
+.order-summary {
+  background: white;
+  padding: 20px;
+  width: 30%;
+  border-radius: 6px;
+  box-shadow: 0 0 8px rgba(0,0,0,0.1);
+}
+
+.shipping-info, .payment-method, .email-info {
+  margin-bottom: 20px;
+}
+
+.continue-btn {
+  background-color: #007bff;
+  color: white;
+  padding: 12px;
+  width: 100%;
+  border: none;
+  border-radius: 25px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.continue-btn:hover {
+  background-color: #0056b3;
+}
+
+.terms-text {
+  font-size: 12px;
+  text-align: center;
+  margin-top: 10px;
+}
+
+/* FOOTER */
+footer {
+  background: #007bff;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 40px;
+}
+
+footer ul {
+  list-style: none;
+  padding: 0;
+}
+
+footer ul li {
+  display: inline;
+  margin: 0 10px;
+}
+
+footer ul li a {
+  color: white;
+  text-decoration: none;
+}
+
+/* =======================
+   ✅ RESPONSIVE DESIGN
+   ======================= */
+
+/* Smartphones (max-width: 600px) */
+@media (max-width: 600px) {
+  header {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 15px;
+  }
+
+  nav ul {
+    flex-direction: column;
+    gap: 10px;
+    width: 100%;
+  }
+
+  h3 {
+    font-size: 1.4em;
+    text-align: center;
+  }
+
+  .order-container {
+    flex-direction: column;
+  }
+
+  .box,
+  .order-summary {
+    width: 100%;
+  }
+
+  .continue-btn {
+    font-size: 14px;
+    padding: 10px;
+  }
+
+  footer ul li {
+    display: block;
+    margin: 5px 0;
+  }
+}
+
+/* Tablets (min-width: 601px) and (max-width: 992px) */
+@media (min-width: 601px) and (max-width: 992px) {
+  header {
+    flex-wrap: wrap;
+  }
+
+  .order-container {
+    flex-direction: column;
+  }
+
+  .box,
+  .order-summary {
+    width: 100%;
+  }
+
+  h3 {
+    text-align: center;
+  }
+}
+
+/* Desktops (min-width: 993px) */
+@media (min-width: 993px) {
+  .order-container {
+    flex-direction: row;
+  }
+
+  .box {
+    width: 65%;
+  }
+
+  .order-summary {
+    width: 30%;
+  }
+}
+
+</style>
+<body style="margin-bottom: 100px;">
+    <header>
+        <h2>READORA</h2>
+        <nav>
+            <ul>
+                <li class="active">Shipping</li>
+                <li>Payment</li>
+                <li>Review</li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h3>Please confirm and submit your order</h3>
+
+        <section class="order-container">
+            <div class="shipping-payment">
+                <h5>Shipping and payment</h5>
+                <div class="box">
+                    <div class="shipping-info">
+                        <p><strong>Shipping address</strong></p>
+                        <p>Oluwatosin Adesoro, 5, Apata<br> Lekki, Island, Lagos State, LEKKI 10086</p>
+                        <p>Change</p>
+                    </div>
+                    <div class="payment-method">
+                        <p>Payment method</p>
+                        <p><img src="escrow-icon.png" alt="Escrow Payment"></p>
+                        <p>Change*</p>
+                    </div>
+                    <div class="email-info">
+                        <p><strong>Email address</strong></p>
+                        <p>oluwatosinadesoro96@gmail.com</p>
+                        <p>Change</p>
+                    </div>
+                </div>
+            </div>
+           
+
+           <!-- Order Summary -->
+                <div class="order-summary">
+                    <h4>Order summary</h4>
+                    <p>Item(s) total: N3950</p>
+                    <p>shipping: N950</p>
+                    <p>Tax* N0</p>
+                    <hr>
+                    <h6>Order total (1 item) N3950</h6>
+
+                    <button class="continue-btn">Continue to payment</button>
+
+                    <p class="terms-text">
+                        By clicking the continue button, you agree to Lestellify’s 
+                        <a href="#">Terms of Use</a> and <a href="#">Privacy Policy</a>.
+                    </p>
+                </div>
+            </div>
+        </main>
+
+    <footer>
+        <p>© 2024, BookNest</p>
+        <ul>
+            <li><a href="#">Terms and Conditions</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">About us</a></li>
+        </ul>
+    </footer>
+</body>
+</html>
+
+

@@ -1,0 +1,392 @@
+help me to generate the responsive design of smartphones and tablets and desktop,<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order Review - Readora</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<style>
+    /* Reset and Base Styles */
+    /* === Base Styles (Desktop First) === */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: white;
+  color: #333;
+}
+
+/* Header */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  background-color: white;
+  border-bottom: 2px solid #e0dbdd;
+  flex-wrap: wrap;
+}
+
+header h2 {
+  color: #007bff;
+  margin: 0;
+  font-size: 1.8em;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 1.5em;
+  margin: 10px 0;
+  padding: 0;
+  font-size: 1.1em;
+}
+
+nav ul li {
+  position: relative;
+  cursor: pointer;
+}
+
+nav ul li.active::after {
+  content: "";
+  position: absolute;
+  bottom: -5px;
+  left: 0;
+  width: 100%;
+  height: 3px;
+  background: #007bff;
+}
+
+/* Main */
+main {
+  padding: 40px;
+}
+
+h3 {
+  color: #444;
+  font-size: 1.5em;
+  margin-bottom: 10px;
+}
+
+h5 {
+  color: #444;
+  font-size: 1.1em;
+  margin-bottom: 25px;
+}
+
+.box {
+  background: white;
+  padding: 20px;
+  width: 100%;
+  min-height: 100px;
+  border: 1px solid #b9b4b4;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.contact-form {
+  display: grid;
+  gap: 15px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+label {
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+input, textarea {
+  padding: 10px;
+  width: 100%;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1em;
+}
+
+button {
+  border: 1px solid #4995e7;
+  background-color: white;
+  color: #007bff;
+  padding: 8px 14px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* Order Container */
+.order-container {
+  display: flex;
+  justify-content: space-between;
+  gap: 30px;
+  margin-top: 30px;
+}
+
+.shipping-payment {
+  flex: 1;
+}
+
+.order-summary {
+  width: 30%;
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  box-shadow: 0 0 10px rgba(0,0,0,0.05);
+}
+
+.order-summary h4 {
+  font-size: 1.3em;
+  margin-bottom: 20px;
+}
+
+.order-summary p {
+  display: flex;
+  justify-content: space-between;
+  margin: 10px 0;
+}
+
+.continue-btn {
+  background-color: #007bff;
+  color: white;
+  padding: 14px;
+  width: 100%;
+  border: none;
+  border-radius: 25px;
+  font-size: 16px;
+  margin-top: 30px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.continue-btn:hover {
+  background-color: #0056b3;
+}
+
+.terms-text {
+  font-size: 12px;
+  text-align: center;
+  margin-top: 15px;
+}
+
+.terms-text a {
+  color: #007bff;
+  text-decoration: none;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 20px;
+  background-color: #007bff;
+  color: white;
+}
+
+footer ul {
+  list-style: none;
+  padding: 0;
+  margin: 10px 0 0;
+}
+
+footer ul li {
+  display: inline;
+  margin: 0 10px;
+}
+
+footer ul li a {
+  color: white;
+  text-decoration: none;
+}
+
+/* === Responsive Design === */
+
+/* 📱 Smartphones (max-width: 600px) */
+@media (max-width: 600px) {
+  header {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 10px 15px;
+  }
+
+  header h2 {
+    font-size: 1.5em;
+    margin-bottom: 10px;
+  }
+
+  nav ul {
+    flex-direction: column;
+    width: 100%;
+    gap: 10px;
+    font-size: 1em;
+  }
+
+  main {
+    padding: 20px;
+  }
+
+  h3 {
+    font-size: 1.2em;
+    text-align: center;
+  }
+
+  .order-container {
+    flex-direction: column;
+  }
+
+  .order-summary {
+    width: 100%;
+    order: -1; /* show summary first */
+    margin-bottom: 20px;
+  }
+
+  input, textarea {
+    font-size: 0.95em;
+  }
+
+  .continue-btn {
+    font-size: 14px;
+    padding: 12px;
+  }
+
+  footer ul li {
+    display: block;
+    margin: 8px 0;
+  }
+}
+
+/* 📟 Tablets (601px – 1024px) */
+@media (min-width: 601px) and (max-width: 1024px) {
+  header {
+    flex-wrap: wrap;
+    justify-content: space-between;
+    padding: 15px 25px;
+  }
+
+  nav ul {
+    font-size: 1em;
+    gap: 1em;
+  }
+
+  .order-container {
+    flex-direction: column;
+  }
+
+  .order-summary {
+    width: 100%;
+    margin-top: 30px;
+  }
+
+  input, textarea {
+    font-size: 1em;
+  }
+
+  .continue-btn {
+    font-size: 15px;
+  }
+
+  footer {
+    font-size: 14px;
+  }
+}
+
+/* 💻 Large Desktops (≥1025px) */
+@media (min-width: 1025px) {
+  .container {
+    max-width: 1200px;
+    margin: auto;
+  }
+}
+
+
+  
+</style>
+<body style="margin-bottom: 100px;">
+    <header>
+        <h2>READORA</h2>
+        <nav>
+            <ul>
+                <li class="active">Shipping</li>
+                <li>Payment</li>
+                <li>Review</li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h3>Please confirm and Continue to payment</h3>
+        <h5>Reservation and payment</h5>
+
+        <section class="order-container">
+            <div class="shipping-payment">
+                <div class="box">
+                    <div class="shipping-info">
+                        <p>Email address <span>NGN 2000</span></p>
+                        <p>jadesoloamusan96@gmail.com</p>
+                        <button>Change</button>
+                    </div>
+                    <div class="payment-method">
+                        <p>Payment method</p>
+                        <button>Change</button>
+                    </div>
+                    <div class="email-info">
+
+
+
+                <form class="contact-form">
+                 <div class="form-group">
+                   <label for="name">Card Name</label>
+                    <input type="text" id="name" placeholder="" required>
+                    
+                 </div>
+                      <div class="form-group">
+                       <label for="email">Card Number</label>
+                        <input type="email" id="email" placeholder="">
+                     </div>
+
+                 <div class="form-group">
+                   <label for="phone">Expiry Date</span></label>
+                     <input type="tel" id="phone" placeholder="">
+                    </div>
+
+                     <div class="form-group">
+                       <label for="transaction">CVC</label>
+                         <input type="text" id="transaction" placeholder="">
+                        </div>   
+                    </div>
+                </div>
+            </div>
+           
+
+           <!-- Order Summary -->
+                <div class="order-summary">
+                    <h4>Order summary</h4>
+                    <p>1 VIP invitation <span>NGN 2000</span></p>
+                    <p>Tax* <span>N0</span></p>
+                    <hr>
+                    <p class="total">total (1 item) <span>NGN 2000</span></p>
+
+                    <button class="continue-btn">Continue to payment</button>
+
+                    <p class="terms-text">
+                        By clicking the continue button, you agree to Lestellify’s 
+                        <a href="#">Terms of Use</a> and <a href="#">Privacy Policy</a>.
+                    </p>
+                </div>
+            </div>
+        </main>
+
+    <footer>
+        <p>© 2024, BookNest</p>
+        <ul>
+            <li><a href="#">Terms and Conditions</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">About us</a></li>
+        </ul>
+    </footer>
+</body>
+</html>
+
+

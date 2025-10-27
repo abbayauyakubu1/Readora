@@ -1,0 +1,87 @@
+/* Reset some default styles */
+body, h2, h3, p, ul {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #d8d5d5;
+    padding: 20px;
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    height: 15%;
+    background:  #f5f2f2;
+    padding: 20px;
+    width: 100vh;
+    border-radius: 10px;
+    height: 110vh;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* General section styles */
+section {
+    margin-bottom: 20px;
+}
+
+/* Headings */
+h2 {
+    color: #007bff;
+    padding-bottom: 5px;
+    margin-bottom: 15px;
+}
+
+h3 {
+    color: #007bff;
+    margin-top: 15px;
+    line-height: 3em;
+}
+p{
+    line-height: 30px;
+ 
+}
+
+/* List styles */
+ul {
+    margin-top: 10px;
+    padding-left: 20px;
+    line-height: 30px;
+}
+
+li {
+    margin-bottom: 10px;
+}
+
+/* Step box styles */
+.step {
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 5px;
+}
+h3{
+    color: black;
+    font-size: 18px;
+    margin-right: 1;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .container {
+        padding: 15px;
+    }
+
+    h2 {
+        font-size: 20px;
+    }
+
+    h3 {
+        font-size: 18px;
+    }
+
+    p, li {
+        font-size: 14px;
+    }
+}

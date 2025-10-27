@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Responsive Design</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Roboto', sans-serif;
+    }
+
+    body {
+      background: #fff;
+      color: #333;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1300px;
+      margin: 0 auto;
+      background: #fcfcfc;
+      display: flex;
+      flex-direction: column;
+      padding: 1em;
+    }
+
+    .top-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1.2rem 1rem;
+      border-bottom: 1px solid #ecebeb;
+    }
+
+    .logo {
+      color: #007bff;
+      font-size: 1.8rem;
+      font-weight: bold;
+    }
+
+    .menu-icon {
+      font-size: 1.8rem;
+      cursor: pointer;
+    }
+
+    input {
+      width: 100%;
+      padding: 12px 15px;
+      margin-top: 2em;
+      border-radius: 7px;
+      border: 1px solid #ddd;
+      font-size: 16px;
+    }
+
+    img {
+      width: 100%;
+      height: auto;
+      margin-top: 2em;
+      border-radius: 8px;
+      display: block;
+    }
+
+    h3, h4, p {
+      margin-left: 1em;
+      margin-top: 0.8em;
+    }
+
+    h4 {
+      color: #007bff;
+      font-size: 20px;
+    }
+
+    button {
+      display: block;
+      margin-left: auto;
+      margin-top: 1em;
+      padding: 12px;
+      color: #fff;
+      background: #007bff;
+      width: 150px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #0056b3;
+    }
+
+    /* ===================
+       Responsive Design
+    ====================*/
+
+    /* Tablets (768px and below) */
+    @media (max-width: 768px) {
+      .logo {
+        font-size: 1.5rem;
+      }
+
+      input {
+        font-size: 15px;
+      }
+
+      button {
+        width: 120px;
+        font-size: 14px;
+      }
+
+      img {
+        height: auto;
+      }
+    }
+
+    /* Smartphones (480px and below) */
+    @media (max-width: 480px) {
+      .top-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.5em;
+      }
+
+      .logo {
+        font-size: 1.4rem;
+      }
+
+      .menu-icon {
+        font-size: 1.4rem;
+      }
+
+      input {
+        font-size: 14px;
+      }
+
+      button {
+        width: 100%;
+        margin: 1em 0;
+      }
+
+      h4 {
+        font-size: 18px;
+      }
+
+      p {
+        font-size: 15px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <header class="top-header">
+      <h1 class="logo">READORA</h1>
+      <div class="menu-icon">&#9776;</div>
+    </header>
+
+    <section class="input">
+      <input type="text" placeholder="Search by Title, Author or Genre">
+      <img src="https://via.placeholder.com/1300x400" alt="Book Banner">
+    </section>
+
+    <h3>Discover Amazing Stories</h3>
+    <h4>Featured Author: Jane Doe</h4>
+    <p>Explore hundreds of books, genres, and authors that match your interests.</p>
+    <button>Explore</button>
+  </div>
+
+</body>
+</html>

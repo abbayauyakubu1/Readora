@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order Review - Readora</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<style>
+    /* Reset and Base Styles */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: white;
+}
+.main-container{
+    width: 100px;
+    padding: 20px;
+    
+}
+
+/* Header */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+    background-color: white;
+    border-bottom: 1px solid #b3b0b0;
+}
+
+header h2 {
+    color: #007bff;
+    margin: 0;
+    margin-left: 30px;
+    margin-left: 17p;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 3em;
+    font-size: 17px;
+    margin-right: 15px;
+    margin-top: 17px;
+    
+}
+
+nav ul li {
+    position: relative;
+    padding-bottom: 5px;
+    cursor: pointer;
+
+  
+}
+
+nav ul li.active::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 90%;
+    height: 2px;
+   
+}
+
+/* Main Section */
+abba{
+    padding: 20px;
+    width: 100%;
+}
+
+h3 {
+    color: #007bff;
+    font-size: 20px;
+    margin-left: 20px;
+    
+}
+h5{
+    margin-bottom: 30px;
+    font-size: 20px;
+    margin-right: 9em;
+    margin-left: 18px;
+}
+h4{
+    color: #007bff;
+    font-size: 20px;
+    margin-bottom: 26px;
+    margin-left: 8px; 
+}
+h6{
+    font-size: 1.5em;
+    margin-top: 15px;
+    
+}
+
+.box {
+    background: white;
+    padding: 15px;
+    width: 20em;
+    height: 80%;
+    margin-left: 22px;
+    border: 1px solid rgb(201, 199, 199);
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.shipping-info,
+.payment-method,
+.email-info {
+    margin-bottom: 15px;
+    line-height: 2.1em;
+    color: #444;
+}
+
+
+/* Order Container */
+.order-container {
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 20px;
+    margin-top: 20px;
+    
+}
+
+
+.info a {
+    color: #007bff;
+    text-decoration: none;
+}
+
+
+/* Order Summary */
+.order-summary {
+    width: 100%;
+    background: white;
+    padding: 15px;
+    border-radius: 6px;
+    
+}
+
+.order-summary p {
+    display: flex;
+    margin-left: 5px;
+    justify-content: space-between;
+    margin: 10px 0;
+    margin-bottom: 10px;
+
+}
+
+.continue-btn {
+    background-color: #007bff;
+    color: white;
+    padding: 10px;
+    width: 100%;
+    border: none;
+    font-size: 18px;
+    border-radius: 18px;
+    margin-top: 40px;
+    cursor: pointer;
+}
+
+.terms-text {
+    font-size: 12px;
+    text-align: center;
+    margin-bottom: 100%;
+    flex-direction: column;
+    
+}
+.terms-text a{
+    margin-top: 10px;
+    font-size: 12px;
+    
+    
+}
+
+
+hr{
+    margin-top: 1px;
+}
+
+.footer {
+    background: #007bff;
+    color: white;
+    padding: 2rem 2rem;
+    width: 70%;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    margin-top: 3rem;
+  }
+  
+  .footer-links a {
+    color: white;
+    margin-left: 1rem;
+    text-decoration: none;
+  }
+  
+  .footer-links a:hover {
+    text-decoration: underline;
+  }
+
+
+
+/* Responsive Design */
+@media (max-width: 600px){
+    .main-container{
+      width: 70%;
+      padding: 20px;
+}
+    h5{
+     margin-bottom: 30px;
+     font-size: 10px;
+     margin-right: 9em;
+     margin-left: 18px;
+}
+    h4{
+     color: #007bff;
+     font-size: 13px;
+     margin-bottom: 26px;
+     margin-left: px; 
+}
+
+    header {
+      width: 90%;
+      display: flex;
+     justify-content: space-between;
+     align-items: center;
+     padding: 15px;
+     background-color: white;
+     border-bottom: 1px solid #b3b0b0;
+}
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 3em;
+    font-size: 10px;
+    margin-right: 100px;
+    margin-top: 14px;
+    
+}
+h3 {
+    color: #007bff;
+    font-size: 15px;
+    margin-left: 2px;
+    
+}
+header h2 {
+    color: #007bff;
+    margin: 0;
+    font-size: 13px;
+    margin-right: 2px;
+}
+.box {
+    background: white;
+    padding: 15px;
+    width: 15em;
+    height: 80%;
+    margin-left: 10px;
+    border: 1px solid rgb(201, 199, 199);
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+.footer {
+    background: #007bff;
+    color: white;
+    padding: 2rem 2rem;
+    font-size: 30px;
+    width: 50%;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    margin-top: 3rem;
+  }
+  .order-summary {
+    width: 90%;
+    background: white;
+    padding: 15px;
+    border-radius: 6px;
+    
+}
+}
+
+/*responsive desing*/
+@media screen and (max-width: 768px){
+    .main-container{
+      width: 160%;
+      padding: 20px;
+}
+    h5{
+     margin-bottom: 30px;
+     font-size: 26px;
+     margin-right: 9em;
+     margin-left: 18px;
+}
+    h4{
+     color: #007bff;
+     font-size: 25px;
+     margin-bottom: 26px;
+     margin-left: px; 
+}
+header {
+      display: flex;
+     justify-content: space-between;
+     align-items: center;
+     padding: 15px;
+     background-color: white;
+     border-bottom: 1px solid #b3b0b0;
+}
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 3em;
+    font-size: 24px;
+    margin-right: 100px;
+    margin-top: 14px;
+    
+}
+h3 {
+    color: #007bff;
+    font-size: 30px;
+    margin-left: 18px;
+}
+header h2 {
+    color: #007bff;
+    margin: 0;
+    font-size: 28px;
+    
+}
+.box {
+    background: white;
+    padding: 15px;
+    width: 37.6em;
+    height: 80%;
+    margin-left: 10px;
+    border: 1px solid rgb(201, 199, 199);
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+p strong{
+    font-size: 30px;
+}
+.email-info{
+    font-size: 30px;
+}
+p{
+    font-size: 29px;  
+}
+.continue-btn {
+    background-color: #007bff;
+    color: white;
+    padding: 13px;
+    width: 120%;
+    border: none;
+    font-size: 23px;
+    border-radius: 18px;
+    margin-top: 40px;
+    cursor: pointer;
+}
+.terms-text {
+    font-size: 20px;
+    text-align: center;
+    margin-bottom: 100%;
+    flex-direction: column;
+    
+}
+.terms-text a{
+    margin-top: 19px;
+    font-size: 18px;
+    
+    
+}
+.order-summary {
+    width: 96%;
+    background: white;
+    padding: 15px;
+    border-radius: 6px;
+    
+    
+}
+.footer {
+    background: #007bff;
+    color: white;
+    padding: 3rem 3rem;
+    width: 140%;
+    font-size: 23px;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    margin-top: 3rem;
+  }
+
+}
+/*responsive desing*/
+@media(min-width: 1024px){
+    .main-container{
+      width: 130%;
+      padding: 20px;
+}
+    h5{
+     margin-bottom: 30px;
+     font-size: 20px;
+     margin-right: 10em;
+     margin-left: 18px;
+}
+    h4{
+     color: #007bff;
+     font-size: 28px;
+     margin-bottom: 26px;
+     margin-left: px; 
+}
+header {
+      width: 80em;
+      display: flex;
+     justify-content: space-between;
+     align-items: center;
+     padding: 15px;
+     background-color: white;
+     border-bottom: 1px solid #b3b0b0;
+}
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 2em;
+    font-size: 20px;
+    margin-left: 100px;
+    margin-top: 14px;
+    
+}
+h3 {
+    color: #007bff;
+    font-size: 35px;
+    margin-left: 2px;
+}
+header h2 {
+    color: #007bff;
+    margin: 0;
+    font-size: 30px;
+    
+}
+.box {
+    background: white;
+    padding: 17px;
+    width: 78em;
+    height: 80%;
+    margin-left: 10px;
+    border: 1px solid rgb(201, 199, 199);
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+p strong{
+    font-size: 24px;
+    
+}
+.email-info{
+    font-size: 20px;
+}
+p{
+    font-size: 25px;  
+}
+.order-summary {
+    width: 98%;
+    background: white;
+    padding: 10px;
+    margin-left: 1px;
+    border-radius: 6px;
+    font-size: 20px;
+    
+}
+  .continue-btn {
+     background-color: #007bff;
+     color: white;
+     padding: 8px;
+     width: 90%;
+     border: none;
+     font-size: 37px;
+     border-radius: 18px;
+     margin-top: 40px;
+     cursor: pointer;
+  }
+   .terms-text {
+     font-size: 23px;
+     text-align: center;
+     margin-bottom: 100%;
+     flex-direction: column;
+    
+}
+   .footer {
+     background: #007bff;
+     color: white;
+     padding: 3rem 3rem;
+     width: 124%;
+     font-size: 30px;
+     display: flex;
+     justify-content: space-between;
+     flex-wrap: wrap;
+     margin-top: 3rem;
+  }
+    
+
+}
+
+
+
+
+</style>
+<body style="margin-bottom: 100px;">
+    <div class="main-container">
+    <header>
+        <h2>READORA</h2>
+        <nav>
+            <ul>
+                <li class="active">Shipping</li>
+                <li>Payment</li>
+                <li>Review</li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="abba">
+        <h3>Please confirm and submit your order</h3>
+
+        <section class="order-container">
+            <div class="shipping-payment">
+                <h5>Shipping and payment</h5>
+                <div class="box">
+                    <div class="shipping-info">
+                        <p><strong>Shipping address</strong></p>
+                        <p>Oluwatosin Adesoro, 5, Apata<br> Lekki, Island, Lagos State, LEKKI 10086</p>
+                        <p>Change</p>
+                    </div>
+                    <div class="payment-method">
+                        <p>Payment method</p>
+                        <p><img src="download (2).png" alt="Escrow Payment"></p>
+                        <p>Change*</p>
+                    </div>
+                    <div class="email-info">
+                        <p><strong>Email address</strong></p>
+                        <p>oluwatosinadesoro96@gmail.com</p>
+                        <p>Change</p>
+                    </div>
+                </div>
+            </div>
+           
+
+           <!-- Order Summary -->
+                <div class="order-summary">
+                    <h4>Order summary</h4>
+                    <p>1 VIP invitation <span>NGN 2000</span></p>
+                    <p>Tax * <span>N0</span></p>
+                    <hr>
+                    <p class="total">Total (1 item) <span>NGN 2000</span></p>
+
+                    <button class="continue-btn">Continue to payment</button>
+
+                    <p class="terms-text">
+                        By clicking the continue button, you agree to Lestellify’s 
+                        <a href="#">Terms of Use</a> and <a href="#">Privacy Policy</a>.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+    <div>© 2024, BookNest</div>
+    <div class="footer-links">
+      <a href="#">Terms and Conditions</a>
+      <a href="#">Privacy Policy</a>
+      <a href="#">About us</a>
+    </div>
+  </footer>
+</body>
+</html>
+
+

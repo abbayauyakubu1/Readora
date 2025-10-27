@@ -1,0 +1,166 @@
+/* ========== Global Styles ========== */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #fff;
+  color: #000;
+  line-height: 1.6;
+  padding: 20px;
+}
+
+/* ========== Navigation ========== */
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #007bff;
+  margin-left: 20px;
+}
+
+.search {
+  flex: 1;
+  margin: 0 6px;
+  padding: 15px;
+  font-size: 1rem;
+  border: 2px solid #007bff;
+  border-radius: 30px;
+  min-width: 200px;
+}
+
+.nav-links a {
+  margin-left: 10px;
+  text-decoration: none;
+  color: #007bff;
+}
+
+/* ========== Categories ========== */
+.categories {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 16px;
+  padding-bottom: 10px;
+}
+
+.category-button {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 15px;
+  font-size: 1.2em;
+  border-radius: 30px;
+}
+
+/* ========== Contact Form ========== */
+.container {
+  max-width: 800px;
+  margin: auto;
+  padding: 20px;
+}
+
+h1 {
+  font-size: 2em;
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+
+p {
+  margin-bottom: 20px;
+}
+
+.contact-form {
+  display: grid;
+  gap: 15px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+label {
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+input,
+textarea {
+  padding: 17px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1em;
+}
+
+textarea {
+  min-height: 20em;
+  resize: vertical;
+}
+
+.buttons {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+button {
+  padding: 10px 20px;
+  border: none;
+  font-size: 1em;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.submit {
+  background-color: #007bff;
+  color: #fff;
+  width: 40%;
+}
+
+.cancel {
+  background-color: white;
+  color: #007bff;
+  width: 40%;
+  border: 2px solid #007bff;
+}
+
+/* ========== Footer ========== */
+footer {
+  background-color: #007bff;
+  color: white;
+  padding: 40px;
+  margin-top: 40px;
+}
+
+.footer-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.footer-links a {
+  color: white;
+  margin: 0 10px;
+  text-decoration: none;
+}
+
+.footer-links a:hover {
+  text-decoration: underline;
+}
+
+/* ========== 📱 Smartphones (max-width: 600px) ========== */
+@media (max-width: 600px) {
+  .nav {
+    flex-direction: column;
+    align-items: c

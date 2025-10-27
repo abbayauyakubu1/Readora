@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>READORA</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<style>
+    /* Reset basic styles */
+    /* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  color: #333;
+}
+
+/* ===== NAVIGATION ===== */
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  padding: 1rem;
+}
+
+.logo {
+  font-size: 1.6rem;
+  font-weight: bold;
+  color: #007bff;
+}
+
+.search {
+  flex: ;
+  max-width: 600px;
+  padding: 10px;
+  border: 2px solid #007bff;
+  border-radius: 30px;
+  margin: 0 1rem;
+}
+
+.nav-links span {
+  margin-left: 10px;
+  color: #007bff;
+  cursor: pointer;
+}
+
+/* ===== CATEGORIES ===== */
+.categories {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 1rem;
+}
+
+.category-button {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  font-size: 1rem;
+  border-radius: 30px;
+}
+
+.categories a {
+  text-decoration: none;
+  color: #007bff;
+  font-size: 1rem;
+}
+
+/* ===== HERO SECTION ===== */
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  padding: 2rem;
+  gap: 1.5rem;
+}
+
+.hero-text {
+  flex: 1;
+  min-width: 280px;
+}
+
+.hero-text h2 {
+  font-size: 1.8rem;
+  color: #007bff;
+  margin-bottom: 1rem;
+}
+
+.hero-text p {
+  max-width: 600px;
+  margin-bottom: 1.5rem;
+}
+
+.submit,
+.cancel {
+  padding: 10px 20px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+}
+
+.submit {
+  background-color: #007bff;
+  color: #fff;
+}
+
+.cancel {
+  background-color: #fff;
+  color: #007bff;
+  border: 2px solid #007bff;
+  margin-left: 10px;
+}
+
+.hero-image img {
+  width: 280px;
+  height: auto;
+  border-radius: 8px;
+}
+
+/* ===== FEATURED IMAGE ===== */
+.featured-image img {
+  width: 100%;
+  display: block;
+  border-radius: 8px;
+  margin: 2rem 0;
+}
+
+/* ===== ABOUT SECTION ===== */
+.about {
+  padding: 2rem;
+}
+
+.about h3 {
+  margin-top: 1.5rem;
+  color: #007bff;
+}
+
+.features {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 1rem;
+  margin: 1.5rem 0;
+}
+
+.feature {
+  background: #f0f0f0;
+  padding: 1rem;
+  border-radius: 6px;
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+/* ===== FOOTER ===== */
+.footer {
+  background: #007bff;
+  color: #fff;
+  padding: 1rem;
+  text-align: center;
+}
+
+.footer nav {
+  margin-top: 0.5rem;
+}
+
+.footer nav a {
+  color: #fff;
+  margin: 0 0.5rem;
+  text-decoration: none;
+}
+
+/* ===========================
+   RESPONSIVE DESIGN
+   =========================== */
+
+/* 📱 Smartphones (up to 600px) */
+@media (max-width: 600px) {
+  .nav {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .search {
+    width: 100%;
+    margin: 10px 0;
+  }
+
+  .categories {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .category-button {
+    width: 100%;
+  }
+
+  .hero {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero-text h2 {
+    font-size: 1.4rem;
+  }
+
+  .hero-text p {
+    font-size: 0.95rem;
+  }
+
+  .hero-image img {
+    width: 80%;
+    margin: 0 auto;
+  }
+
+  .submit, .cancel {
+    width: 100%;
+    margin: 5px 0;
+  }
+}
+
+/* 💻 Tablets (601px–992px) */
+@media (min-width: 601px) and (max-width: 992px) {
+  .nav {
+    padding: 1rem 2rem;
+  }
+
+  .search {
+    width: 70%;
+  }
+
+  .categories {
+    justify-content: center;
+  }
+
+  .hero {
+    flex-direction: row;
+    flex-wrap: wrap;
+    text-align: left;
+  }
+
+  .hero-text h2 {
+    font-size: 1.6rem;
+  }
+
+  .hero-text p {
+    font-size: 1rem;
+  }
+
+  .hero-image img {
+    width: 250px;
+  }
+}
+
+/* 🖥️ Desktop (993px and up) */
+@media (min-width: 993px) {
+  .hero-text h2 {
+    font-size: 2rem;
+  }
+
+  .hero-text p {
+    font-size: 1.1rem;
+  }
+
+  .search {
+    width: 800px;
+
+  }
+
+  .hero-image img {
+    width: 320px;
+  }
+}
+
+
+
+
+
+</style>
+<body>
+   <!-- HEADER -->
+  <header class="header">
+    <div class="nav">
+      <div class="logo">READORA</div>
+      <input type="text" placeholder="Search by title, genre, author..." class="search">
+      <div class="nav-links">
+         <div class="lang-select">
+          <span>EN/NGN</span>
+        <span>Sign in/Register</span>
+        <span>🛒</span>
+        <span>Cart</span>
+      </div>
+    </div>
+    <nav class="categories">
+      <button class="category-button">&#9776; All Categories</button>
+      <a href="#">Best Selling Books</a>
+      <a href="#">Best Featured Books</a>
+      <a href="#">Books Of The Week</a>
+      <a href="#">Monthly Selection</a>
+      <a href="*">More</a>
+      </nav>
+  </header>
+  <main class="main-content">
+    <section class="hero">
+      <div class="hero-text">
+        <h2>Find Your Text Great Read or Sell Your Treasured Books</h2>
+        <p>
+          Welcome to READORA, your one-stop online destination for discovering and buying books! Whether you're a passionate reader, a student, or simply looking for your next great read, READORA offers a wide range of genres to suit every taste.
+        </p>
+        
+        <div class="buttons">
+        <button type="submit" class="submit">Submit</button>
+        <button type="reset" class="cancel">Cancel</button>
+      </div>
+      </div>
+      <div class="hero-image">
+        <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f" alt="Reading a book on tablet" />
+      </div>
+    </section>
+
+    <section class="featured-image">
+      <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f" alt="Library" />
+    </section>
+
+    <section class="about">
+      <p>
+        READORA is an innovative e-commerce platform designed for book lovers and sellers alike. Whether you are searching for your next great read or looking to sell your treasured collection, READORA offers a seamless and enjoyable experience.
+      </p>
+
+      <h3>For Buyers</h3>
+      <p>
+        Discover a vast selection of books across every genre, from timeless classics to contemporary bestsellers. Our intuitive search and filtering options make it easy to find exactly what you are looking for. Detailed book descriptions, user reviews, and ratings help you make informed choices, while our secure checkout process ensures a smooth transaction every time.
+      </p>
+
+      <div class="features">
+        <div class="feature">
+          <span>✔️</span>
+          <p>Explore a vast collection of books from every genre</p>
+        </div>
+        <div class="feature">
+          <span>✔️</span>
+          <p>Seamless and secure payment process</p>
+        </div>
+        <div class="feature">
+          <span>✔️</span>
+          <p>Manage your inventory and sales with ease</p>
+        </div>
+        <div class="feature">
+          <span>✔️</span>
+          <p>A reliable community of book lovers</p>
+        </div>
+      </div>
+
+      <h3>Why READORA</h3>
+      <ul>
+        <li>Wide Selection: Access an extensive library of books from all over the world.</li>
+        <li>Easy to Use: Our clean, intuitive interface makes buying and selling books effortless.</li>
+        <li>Trusted Community: Join a thriving community of book enthusiasts who share your passion.</li>
+        <li>Secure: Transactions are always safe and reliable.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2024 BookNest</p>
+    <nav>
+      <a href="#">Terms and Conditions</a>
+      <a href="#">Privacy Policy</a>
+    </nav>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,365 @@
+/* --- Global Styles & Variables --- */
+:root {
+  --primary-color: #007bff;
+  --dark-color: #333;
+  --light-color: #fff;
+  --grey-color: #f4f4f4;
+  --border-color: #ddd;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: var(--light-color);
+  color: var(--dark-color);
+  line-height: 1.6;
+}
+
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.hidden {
+  display: none !important;
+}
+
+/* --- Base Styles (Mobile First) --- */
+
+/* Header */
+.header {
+  border-bottom: 1px solid var(--border-color);
+  padding: 1rem 5%;
+}
+
+.header-main {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: var(--primary-color);
+}
+
+.search-bar {
+  width: 100%; /* Full width on mobile */
+  padding: 0.75rem;
+  border: 1px solid var(--border-color);
+  border-radius: 30px;
+  font-size: 1rem;
+}
+
+.header-nav {
+  display: none; /* Hidden on mobile, shown on larger screens */
+}
+
+.menu-toggle {
+  font-size: 1.5rem;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.categories-nav {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1rem;
+  overflow-x: auto; /* Allow horizontal scrolling on mobile */
+  padding-bottom: 0.5rem;
+}
+
+.categories-nav a {
+  text-decoration: none;
+  color: var(--primary-color);
+  white-space: nowrap;
+}
+
+/* Hero Section */
+.hero {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  padding: 2rem 5%;
+  gap: 2rem;
+}
+
+.hero-image img {
+  width: 100%;
+  max-width: 300px;
+  height: auto;
+  border-radius: 8px;
+  margin: 0 auto;
+}
+
+.hero-text h2 {
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+}
+
+.hero-buttons {
+  margin-top: 2rem;
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.btn {
+  padding: 0.75rem 1.5rem;
+  border-radius: 25px;
+  border: 1px solid var(--primary-color);
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-primary {
+  background: var(--primary-color);
+  color: var(--light-color);
+}
+.btn-primary:hover {
+  background: #0056b3;
+}
+
+.btn-secondary {
+  background: var(--light-color);
+  color: var(--primary-color);
+}
+.btn-secondary:hover {
+  background: var(--grey-color);
+}
+
+/* Featured Banner */
+.featured-banner img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* About & Why Sections */
+.about, .why {
+  padding: 2rem 0;
+}
+
+.intro-text {
+  font-size: 1.1rem;
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+h3 {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+  border-bottom: 2px solid var(--primary-color);
+  padding-bottom: 0.5rem;
+  display: inline-block;
+}
+
+.features {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+  margin: 1.5rem 0;
+}
+
+.feature {
+  background: var(--grey-color);
+  padding: 1rem;
+  border-radius: 6px;
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.why ul {
+  list-style-position: inside;
+  padding-left: 0;
+}
+
+.why li {
+  margin-bottom: 0.5rem;
+}
+
+/* Modal */
+.overlay {
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(0,0,0,0.6);
+  z-index: 10;
+}
+
+.modal {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: var(--light-color);
+  padding: 2rem;
+  border-radius: 8px;
+  z-index: 11;
+  width: 90%;
+  max-width: 400px;
+}
+
+.tabs {
+  display: flex;
+  border-bottom: 1px solid var(--border-color);
+  margin-bottom: 1rem;
+}
+
+.tab-link {
+  flex: 1;
+  padding: 0.75rem;
+  background: none;
+  border: none;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  color: #888;
+}
+
+.tab-link.active {
+  color: var(--primary-color);
+  border-bottom: 3px solid var(--primary-color);
+}
+
+.modal form label {
+  display: block;
+  margin-top: 0.5rem;
+  margin-bottom: 0.2rem;
+}
+
+.modal form input {
+  width: 100%;
+  padding: 0.75rem;
+  border: 1px solid var(--border-color);
+  border-radius: 4px;
+  margin-bottom: 0.5rem;
+}
+
+.btn-full {
+  width: 100%;
+  margin-top: 1rem;
+}
+
+.terms {
+  font-size: 0.8rem;
+  text-align: center;
+  margin: 1rem 0;
+}
+
+.divider {
+  text-align: center;
+  margin: 1.5rem 0;
+  color: #888;
+}
+
+.google-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  width: 100%;
+  padding: 0.75rem;
+  border: 1px solid var(--border-color);
+  border-radius: 25px;
+  background: none;
+  cursor: pointer;
+}
+
+.google-btn img {
+  width: 20px;
+  height: 20px;
+}
+
+/* Footer */
+.footer {
+  background: var(--primary-color);
+  color: var(--light-color);
+  padding: 2rem 0;
+  text-align: center;
+}
+.footer-content {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+.footer-links {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+}
+.footer a {
+  color: var(--light-color);
+  text-decoration: none;
+}
+.footer a:hover {
+  text-decoration: underline;
+}
+
+/* --- Tablet Styles (min-width: 768px) --- */
+@media (min-width: 768px) {
+  .search-bar {
+      order: 2;
+      width: auto;
+      flex-grow: 1; /* Allows search bar to fill space */
+  }
+  .header-nav {
+      display: flex;
+      gap: 1.5rem;
+      order: 3;
+  }
+  .logo {
+      order: 1;
+  }
+  .menu-toggle {
+      display: none; /* Hide hamburger menu */
+  }
+  .categories-nav {
+      justify-content: center;
+  }
+  .hero {
+      flex-direction: row;
+      text-align: left;
+      align-items: center;
+  }
+  .hero-text {
+      flex: 1;
+  }
+  .hero-image {
+      flex: 1;
+  }
+  .hero-buttons {
+      justify-content: flex-start;
+  }
+  .features {
+      grid-template-columns: repeat(2, 1fr);
+  }
+  .footer-content {
+      flex-direction: row;
+      justify-content: space-between;
+  }
+}
+
+/* --- Desktop Styles (min-width: 1024px) --- */
+@media (min-width: 1024px) {
+  .hero {
+      padding: 4rem 5%;
+  }
+  .hero-text h2 {
+      font-size: 2.5rem;
+  }
+  .features {
+      grid-template-columns: repeat(4, 1fr);
+  }
+}

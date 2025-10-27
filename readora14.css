@@ -1,0 +1,274 @@
+/* BASE RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Roboto', sans-serif;
+}
+
+body {
+  background: white;
+  color: #333;
+}
+
+/* MAIN CONTAINER */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  background-color: #fff;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* HEADER */
+.top-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.2rem 1rem;
+  border-bottom: 1px solid #f5f1f1;
+}
+
+.logo {
+  color: #007bff;
+  font-size: 1.6rem;
+  font-weight: bold;
+}
+
+.menu-icon {
+  font-size: 1.8rem;
+  cursor: pointer;
+}
+
+/* ORDER SECTION */
+h6 {
+  color: #007bff;
+  margin: 1.5rem 1rem 0.5rem;
+  font-size: 1.4rem;
+}
+
+p {
+  margin: 0.5rem 1rem;
+  color: #555;
+}
+
+p span {
+  color: #007bff;
+}
+
+h5 {
+  margin: 1.5rem 1rem 1rem;
+  font-size: 1.2rem;
+  color: #222;
+}
+
+/* FLEX CONTAINER */
+.order-container {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin: 1rem;
+}
+
+/* LEFT SECTION */
+.box {
+  background: white;
+  padding: 15px;
+  flex: 1 1 60%;
+  border: 1px solid #f5f6f1;
+  border-radius: 8px;
+}
+
+.shipping-info,
+.payment-method {
+  margin-bottom: 15px;
+  line-height: 1.8em;
+  color: #444;
+}
+
+button {
+  border: 1px solid #007bff;
+  color: #007bff;
+  background-color: white;
+  padding: 8px 14px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+button:hover {
+  background-color: #007bff;
+  color: white;
+}
+
+/* RIGHT SECTION */
+.order-summary {
+  flex: 1 1 35%;
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  border: 1px solid #f5f6f1;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+
+.order-summary h4 {
+  color: #007bff;
+  margin-bottom: 15px;
+}
+
+.order-summary p {
+  display: flex;
+  justify-content: space-between;
+  margin: 10px 0;
+}
+
+.order-summary hr {
+  margin: 15px 0;
+  border: none;
+  border-top: 1px solid #eee;
+}
+
+.total {
+  font-weight: bold;
+}
+
+.continue-btn {
+  background-color: #007bff;
+  color: white;
+  padding: 12px;
+  width: 100%;
+  border: none;
+  font-size: 16px;
+  border-radius: 25px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.continue-btn:hover {
+  background-color: #0056b3;
+}
+
+.terms-text {
+  font-size: 12px;
+  text-align: center;
+  margin-top: 10px;
+  line-height: 1.4;
+}
+
+/* FOOTER */
+.footer {
+  background: #007bff;
+  color: white;
+  padding: 1.5rem;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  margin-top: 3rem;
+}
+
+.footer-links a {
+  color: white;
+  margin-left: 1rem;
+  text-decoration: none;
+}
+
+.footer-links a:hover {
+  text-decoration: underline;
+}
+
+/* =======================
+   ✅ RESPONSIVE DESIGN
+   ======================= */
+
+/* Smartphones (max-width: 600px) */
+@media (max-width: 600px) {
+  .top-header {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+
+  h6 {
+    text-align: center;
+    font-size: 1.2rem;
+  }
+
+  p {
+    font-size: 0.9rem;
+    text-align: center;
+  }
+
+  .order-container {
+    flex-direction: column;
+  }
+
+  .box,
+  .order-summary {
+    width: 100%;
+    margin: 0 auto;
+  }
+
+  button {
+    width: 100%;
+    margin-top: 5px;
+  }
+
+  .footer {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .footer-links {
+    margin-top: 10px;
+  }
+
+  .footer-links a {
+    display: block;
+    margin: 5px 0;
+  }
+}
+
+/* Tablets (min-width: 601px) and (max-width: 992px) */
+@media (min-width: 601px) and (max-width: 992px) {
+  .order-container {
+    flex-direction: column;
+  }
+
+  .box,
+  .order-summary {
+    width: 100%;
+  }
+
+  .footer {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+
+  .logo {
+    font-size: 1.5rem;
+  }
+
+  h6 {
+    font-size: 1.3rem;
+  }
+}
+
+/* Desktops (min-width: 993px) */
+@media (min-width: 993px) {
+  .order-container {
+    flex-direction: row;
+  }
+
+  .box {
+    flex: 1 1 60%;
+  }
+
+  .order-summary {
+    flex: 1 1 35%;
+  }
+
+  h6 {
+    font-size: 1.5rem;
+  }
+}

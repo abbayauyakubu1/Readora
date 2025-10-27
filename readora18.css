@@ -1,0 +1,199 @@
+/* --- Universal Styles & Body --- */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  color: #333;
+}
+
+.page-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.content-wrap {
+  flex: 1;
+  max-width: 1200px;
+  width: 90%;
+  margin: 0 auto;
+  padding-bottom: 40px;
+}
+
+/* --- Header --- */
+.top-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 5%;
+  border-bottom: 1px solid #ddd;
+  background-color: #fff;
+}
+
+.logo {
+  color: #007bff;
+  font-size: 1.5rem;
+}
+
+.menu-icon {
+  font-size: 1.5rem;
+  cursor: pointer;
+}
+
+/* --- Progress Bar --- */
+.progress-bar {
+  display: flex;
+  justify-content: space-between;
+  margin: 30px 0;
+}
+
+.step {
+  color: #aaa;
+  position: relative;
+  text-align: center;
+  width: 33.33%;
+}
+
+.step.active {
+  color: #007bff;
+  font-weight: bold;
+}
+
+.step::before {
+  content: "";
+  display: block;
+  width: 12px;
+  height: 12px;
+  background: #ccc;
+  border-radius: 50%;
+  margin: 0 auto 8px auto;
+}
+
+.step.active::before {
+  background: #007bff;
+}
+
+/* --- Form Styles (Mobile First) --- */
+h2 {
+  font-size: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.shipping-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.form-group label {
+  margin-bottom: 0.5rem;
+  font-weight: bold;
+  font-size: 0.9rem;
+}
+
+.form-group input,
+.form-group select {
+  padding: 0.8rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+  width: 100%;
+}
+
+.btn {
+  padding: 1rem;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  width: 100%;
+  font-size: 1rem;
+  font-weight: bold;
+  margin-top: 1.5rem;
+  transition: background-color 0.3s ease;
+}
+
+.btn:hover {
+  background-color: #0056b3;
+}
+
+/* --- Footer --- */
+.footer {
+  background: #007bff;
+  color: white;
+  padding: 1.5rem 5%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 1rem;
+}
+
+.footer a {
+  color: white;
+  text-decoration: none;
+}
+
+.footer a:hover {
+  text-decoration: underline;
+}
+
+/* --- Tablet Styles (min-width: 768px) --- */
+@media (min-width: 768px) {
+  .menu-icon {
+    display: none; /* Hide hamburger menu on larger screens */
+  }
+
+  h2 {
+    font-size: 1.8rem;
+  }
+
+  .form-row {
+    display: flex;
+    gap: 1.5rem;
+  }
+  
+  /* Make the 3-item row responsive */
+  .form-row:nth-of-type(4) { /* Targets the State, LGA, Postal Code row */
+     display: grid;
+     grid-template-columns: repeat(3, 1fr);
+  }
+
+  .btn {
+    max-width: 300px;
+    align-self: flex-end; /* Aligns button to the right */
+  }
+
+  .footer {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+}
+
+/* --- Desktop Styles (min-width: 1024px) --- */
+@media (min-width: 1024px) {
+  .content-wrap {
+    width: 80%;
+  }
+
+  h2 {
+    text-align: center;
+  }
+
+  .shipping-form {
+    max-width: 800px; /* Center the form on very wide screens */
+    margin: 0 auto;
+  }
+}

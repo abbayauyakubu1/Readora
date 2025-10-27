@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Responsive Design</title>
+  <style>
+    /* Reset and Base Styles */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Roboto', sans-serif;
+    }
+
+    body {
+      background: #fff;
+      color: #333;
+    }
+
+    .container {
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      background: #fcfcfc;
+      min-height: 100vh;
+      padding-bottom: 2rem;
+    }
+
+    /* Header */
+    .top-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1.2rem 1rem;
+      border-bottom: 1px solid #eee;
+    }
+
+    .logo {
+      color: #007bff;
+      font-size: 1.5rem;
+      font-weight: bold;
+    }
+
+    .menu-icon {
+      font-size: 1.5rem;
+      cursor: pointer;
+    }
+
+    /* Content Boxes */
+    .content {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.5rem;
+      padding: 2rem;
+      justify-content: center;
+    }
+
+    .box {
+      background: white;
+      padding: 1rem;
+      width: 20em;
+      border: 1px solid #ddd;
+      border-radius: 10px;
+      text-align: center;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    }
+
+    img {
+      width: 100%;
+      height: auto;
+      border-radius: 7px;
+      margin-bottom: 1rem;
+    }
+
+    h4, h5, h6 {
+      color: #333;
+      margin-bottom: 0.5rem;
+    }
+
+    p {
+      font-size: 0.9rem;
+      color: #666;
+      line-height: 1.4;
+      margin-bottom: 1rem;
+    }
+
+    .button {
+      background: white;
+      border: 2px solid #007bff;
+      color: #007bff;
+      padding: 10px;
+      border-radius: 6px;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .button:hover {
+      background: #007bff;
+      color: white;
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      background: #007bff;
+      color: white;
+      padding: 1rem;
+      margin-top: auto;
+    }
+
+    /* Smartphones */
+    @media (max-width: 600px) {
+      .logo {
+        font-size: 1.2rem;
+      }
+
+      .content {
+        flex-direction: column;
+        align-items: center;
+        padding: 1rem;
+      }
+
+      .box {
+        width: 90%;
+      }
+
+      .button {
+        width: 100%;
+      }
+
+      footer {
+        width: 100%;
+      }
+    }
+
+    /* Tablets */
+    @media (min-width: 601px) and (max-width: 992px) {
+      .content {
+        justify-content: space-evenly;
+      }
+
+      .box {
+        width: 45%;
+      }
+
+      .button {
+        width: 80%;
+      }
+
+      footer {
+        width: 100%;
+      }
+    }
+
+    /* Desktops */
+    @media (min-width: 993px) {
+      .content {
+        justify-content: center;
+      }
+
+      .box {
+        width: 22%;
+      }
+
+      .button {
+        width: 70%;
+      }
+
+      footer {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <main>
+    <div class="container">
+      <header class="top-header">
+        <h1 class="logo">READORA</h1>
+        <div class="menu-icon">&#9776;</div>
+      </header>
+
+      <section class="content">
+        <div class="box">
+          <img src="https://via.placeholder.com/200" alt="Book Image">
+          <h5>Book Title</h5>
+          <p>Short description of the book goes here. Engaging and simple text.</p>
+          <button class="button">Read More</button>
+        </div>
+
+        <div class="box">
+          <img src="https://via.placeholder.com/200" alt="Book Image">
+          <h5>Book Title</h5>
+          <p>Another book summary or detail goes here for the user.</p>
+          <button class="button">Read More</button>
+        </div>
+
+        <div class="box">
+          <img src="https://via.placeholder.com/200" alt="Book Image">
+          <h5>Book Title</h5>
+          <p>More text about the book for readers on all devices.</p>
+          <button class="button">Read More</button>
+        </div>
+      </section>
+
+      <footer>
+        <p>&copy; 2025 READORA | All Rights Reserved</p>
+      </footer>
+    </div>
+  </main>
+</body>
+</html>

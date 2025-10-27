@@ -1,0 +1,295 @@
+/* ========== Base Styles ========== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Roboto', sans-serif;
+}
+
+body {
+  background: #fff;
+  color: #333;
+}
+
+.container {
+  max-width: 450px;
+  margin: 0 auto;
+  display: flex;
+  background: #fcfcfc;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* ========== Header ========== */
+.top-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.2rem 1rem;
+  border-bottom: 1px solid #f1f0f0;
+}
+
+.logo {
+  color: #007bff;
+  font-size: 1.5rem;
+}
+
+.menu-icon {
+  font-size: 1.6rem;
+  cursor: pointer;
+}
+
+/* ========== Form Section ========== */
+.form-container {
+  flex-grow: 1;
+  padding: 1.5rem 1rem;
+}
+
+.tabs {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 1rem;
+  gap: 1rem;
+}
+
+.tabs button {
+  flex: 1;
+  padding: 0.6rem;
+  background: none;
+  border: none;
+  border-bottom: 2px solid #ccc;
+  font-size: 1rem;
+  cursor: pointer;
+  color: #555;
+  transition: all 0.3s;
+}
+
+.tabs button.active {
+  color: #007bff;
+  border-color: #007bff;
+  font-weight: bold;
+}
+
+.signup-form label {
+  display: block;
+  margin: 1rem 0 0.4rem;
+  font-size: 0.95rem;
+}
+
+.signup-form input {
+  width: 100%;
+  padding: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  margin-bottom: 0.8em;
+  font-size: 1rem;
+}
+
+.password-field {
+  position: relative;
+}
+
+.password-field .eye-icon {
+  position: absolute;
+  top: 50%;
+  right: 15px;
+  transform: translateY(-50%);
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.register-btn {
+  width: 100%;
+  padding: 1rem;
+  background: #007bff;
+  border: none;
+  color: white;
+  border-radius: 6px;
+  font-size: 1rem;
+  cursor: pointer;
+  margin-top: 1.2rem;
+}
+
+.agreement {
+  font-size: 0.8rem;
+  text-align: center;
+  color: #666;
+  margin: 0.8rem 0;
+}
+
+.agreement a {
+  color: #007bff;
+  text-decoration: none;
+}
+
+.divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 1.5rem 0;
+}
+
+.divider::before,
+.divider::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: #ccc;
+  margin: 0 0.5rem;
+}
+
+.google-btn {
+  width: 100%;
+  padding: 0.9rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  background: white;
+  font-size: 0.95rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  cursor: pointer;
+}
+
+.google-btn img {
+  width: 22px;
+  height: 22px;
+}
+
+/* ========== Footer ========== */
+footer {
+  background: #007bff;
+  color: white;
+  padding: 1rem;
+  text-align: center;
+}
+
+.footer-links {
+  display: flex;
+  justify-content: space-around;
+  margin-bottom: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.footer-links a {
+  color: white;
+  font-size: 0.85rem;
+  text-decoration: none;
+}
+
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.85rem;
+  flex-wrap: wrap;
+}
+
+/* ======================================
+   📱 Smartphones (max-width: 600px)
+====================================== */
+@media (max-width: 600px) {
+  .container {
+    max-width: 100%;
+    padding: 0 1rem;
+  }
+
+  .top-header {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  .logo {
+    font-size: 1.4rem;
+  }
+
+  .tabs {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .tabs button {
+    width: 100%;
+    font-size: 0.95rem;
+  }
+
+  .signup-form input,
+  .register-btn,
+  .google-btn {
+    width: 100%;
+  }
+
+  footer {
+    font-size: 0.8rem;
+  }
+}
+
+/* ======================================
+   💻 Tablets (601px - 1024px)
+====================================== */
+@media (min-width: 601px) and (max-width: 1024px) {
+  .container {
+    max-width: 700px;
+    padding: 2rem;
+  }
+
+  .logo {
+    font-size: 1.8rem;
+  }
+
+  .signup-form input {
+    font-size: 1.1rem;
+    padding: 1.1rem;
+  }
+
+  .register-btn {
+    font-size: 1.1rem;
+  }
+
+  .google-btn {
+    font-size: 1rem;
+  }
+
+  footer {
+    font-size: 0.9rem;
+  }
+}
+
+/* ======================================
+   🖥️ Desktops (above 1024px)
+====================================== */
+@media (min-width: 1025px) {
+  .container {
+    max-width: 900px;
+    background: #f8f9fc;
+    padding: 2rem 3rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  }
+
+  .top-header {
+    padding: 1.5rem 2rem;
+  }
+
+  .logo {
+    font-size: 2rem;
+  }
+
+  .signup-form {
+    width: 80%;
+    margin: 0 auto;
+  }
+
+  .register-btn,
+  .google-btn {
+    transition: background 0.3s ease;
+  }
+
+  .register-btn:hover {
+    background: #0056b3;
+  }
+
+  .google-btn:hover {
+    background: #f1f1f1;
+  }
+}

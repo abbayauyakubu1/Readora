@@ -1,0 +1,270 @@
+/* ====== BASE STYLES ====== */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: white;
+  color: #333;
+  padding: 20px;
+}
+
+/* ====== HEADER & NAV ====== */
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.logo {
+  font-size: 1.7rem;
+  font-weight: bold;
+  color: #007bff;
+}
+
+.search {
+  flex: 1;
+  margin: 0 10px;
+  padding: 10px 15px;
+  font-size: 1rem;
+  border: 2px solid #007bff;
+  border-radius: 30px;
+  color: #333;
+  width: 40%;
+  min-width: 200px;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #007bff;
+  font-weight: 500;
+}
+
+/* ====== CATEGORY NAVIGATION ====== */
+.categories {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 16px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #ddd;
+}
+
+.category-button {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 12px 16px;
+  font-size: 1rem;
+  border-radius: 30px;
+  cursor: pointer;
+}
+
+.categories a {
+  text-decoration: none;
+  color: #007bff;
+  padding: 10px 12px;
+  transition: color 0.3s;
+}
+
+.categories a:hover {
+  color: #0056b3;
+}
+
+/* ====== MAIN CONTAINER ====== */
+.container {
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 1rem;
+  text-align: center;
+}
+
+h1 {
+  color: #444;
+  margin-bottom: 1rem;
+}
+
+p {
+  color: #666;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+p a {
+  color: #007bff;
+  text-decoration: none;
+}
+
+/* ====== FORM ====== */
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  align-items: center;
+}
+
+.form-group select {
+  padding: 1rem;
+  border: 1px solid #007bff;
+  border-radius: 6px;
+  width: 80%;
+  font-size: 1rem;
+  font-weight: 500;
+  color: #333;
+  background: #f9f9f9;
+  cursor: pointer;
+}
+
+/* ====== FOOTER ====== */
+.footer {
+  background: #007bff;
+  color: white;
+  padding: 1.5rem;
+  margin-top: 3rem;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  text-align: center;
+}
+
+.footer-links {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.footer-links a {
+  color: white;
+  text-decoration: none;
+  font-size: 0.9rem;
+}
+
+.footer-links a:hover {
+  text-decoration: underline;
+}
+
+/* ======================================
+   📱 Smartphones (max-width: 600px)
+====================================== */
+@media (max-width: 600px) {
+  body {
+    padding: 10px;
+  }
+
+  .nav {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .logo {
+    font-size: 1.5rem;
+    margin-bottom: 0.5rem;
+  }
+
+  .search {
+    width: 100%;
+    margin: 10px 0;
+  }
+
+  .nav-links {
+    width: 100%;
+    justify-content: space-around;
+  }
+
+  .categories {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .category-button {
+    width: 100%;
+  }
+
+  .container {
+    text-align: left;
+    padding: 1rem;
+  }
+
+  h1 {
+    font-size: 1.3rem;
+    text-align: center;
+  }
+
+  .form-group select {
+    width: 100%;
+    font-size: 0.95rem;
+  }
+
+  .footer {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .footer-links {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+}
+
+/* ======================================
+   💻 Tablets (601px - 1024px)
+====================================== */
+@media (min-width: 601px) and (max-width: 1024px) {
+  .nav {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .search {
+    width: 60%;
+  }
+
+  .container {
+    max-width: 700px;
+  }
+
+  h1 {
+    font-size: 1.6rem;
+  }
+
+  .form-group select {
+    width: 90%;
+  }
+
+  .footer {
+    justify-content: space-around;
+  }
+}
+
+/* ======================================
+   🖥️ Desktops (above 1024px)
+====================================== */
+@media (min-width: 1025px) {
+  .container {
+    max-width: 1000px;
+    background: #f8f9fc;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+  }
+
+  .form-group select {
+    width: 70%;
+  }
+
+  .footer {
+    padding: 2rem 4rem;
+  }
+}

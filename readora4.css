@@ -1,0 +1,120 @@
+/* ===== Base Style (Desktop First) ===== */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #f8f9fa;
+    color: #333;
+    line-height: 1.6;
+  }
+  
+  .container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 20px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  }
+  
+  h2 {
+    color: #007bff;
+    font-size: 28px;
+    margin-bottom: 10px;
+  }
+  
+  h3 {
+    color: #333;
+    font-size: 20px;
+    margin-top: 15px;
+  }
+  
+  p {
+    font-size: 16px;
+    margin-bottom: 10px;
+  }
+  
+  ul {
+    margin-left: 20px;
+  }
+  
+  ul li {
+    font-size: 16px;
+    margin-bottom: 6px;
+  }
+  
+  /* Step Container */
+  .step {
+    margin-bottom: 20px;
+    padding: 15px;
+    background: #eef3fb;
+    border-radius: 8px;
+    border-left: 4px solid #007bff;
+  }
+  
+  /* ===== Responsive Design ===== */
+  
+  /* 📱 Smartphones (max-width: 600px) */
+  @media (max-width: 600px) {
+    .container {
+      padding: 15px;
+    }
+  
+    h2 {
+      font-size: 22px;
+      text-align: center;
+    }
+  
+    h3 {
+      font-size: 16px;
+    }
+  
+    p, ul li {
+      font-size: 14px;
+    }
+  
+    .step {
+      padding: 10px;
+      border-left: 3px solid #007bff;
+    }
+  }
+  
+  /* 📟 Tablets (min-width: 601px) and (max-width: 1024px) */
+  @media (min-width: 601px) and (max-width: 1024px) {
+    .container {
+      max-width: 90%;
+      padding: 20px;
+    }
+  
+    h2 {
+      font-size: 25px;
+    }
+  
+    h3 {
+      font-size: 18px;
+    }
+  
+    p, ul li {
+      font-size: 15px;
+    }
+  
+    .step {
+      padding: 12px;
+    }
+  }
+  
+  /* 💻 Large Desktops (min-width: 1025px) */
+  @media (min-width: 1025px) {
+    .container {
+      max-width: 1100px;
+    }
+  
+    h2 {
+      font-size: 28px;
+    }
+  
+    p {
+      font-size: 16px;
+    }
+  }
+  

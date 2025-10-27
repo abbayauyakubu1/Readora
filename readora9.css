@@ -1,0 +1,139 @@
+
+    /* ========== RESET & BASE STYLES ========== */
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f9f9f9;
+      color: #333;
+    }
+
+    /* ========== HEADER ========== */
+    header {
+      background: #004080;
+      color: white;
+      padding: 25px 10px;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2rem;
+      letter-spacing: 1px;
+    }
+
+    /* ========== FEATURES SECTION ========== */
+    .features {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+      padding: 40px 20px;
+      justify-items: center;
+    }
+
+    .feature {
+      background: white;
+      width: 100%;
+      max-width: 800px;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .feature:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    }
+
+    .feature h2 {
+      color: #004080;
+      font-size: 1.4rem;
+      margin-bottom: 10px;
+    }
+
+    .feature ul {
+      padding-left: 20px;
+      line-height: 1.7;
+    }
+
+    /* ========== FOOTER ========== */
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #004080;
+      color: white;
+      font-size: 0.9rem;
+      margin-top: 40px;
+    }
+
+    /* ===============================
+       📱 SMARTPHONES (MAX 480px)
+    =============================== */
+    @media (max-width: 480px) {
+      header h1 {
+        font-size: 1.5rem;
+      }
+
+      .features {
+        padding: 20px 10px;
+      }
+
+      .feature {
+        width: 95%;
+        padding: 15px;
+      }
+
+      .feature h2 {
+        font-size: 1.2rem;
+      }
+
+      footer {
+        font-size: 0.8rem;
+        padding: 15px;
+      }
+    }
+
+    /* ===============================
+       📱 TABLETS (481px - 1024px)
+    =============================== */
+    @media (min-width: 481px) and (max-width: 1024px) {
+      .features {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 25px;
+        padding: 30px 40px;
+      }
+
+      .feature {
+        max-width: 100%;
+      }
+
+      header h1 {
+        font-size: 1.8rem;
+      }
+    }
+
+    /* ===============================
+       💻 DESKTOP (1025px AND ABOVE)
+    =============================== */
+    @media (min-width: 1025px) {
+      .features {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 30px;
+        padding: 50px 80px;
+      }
+
+      .feature {
+        max-width: 100%;
+      }
+
+      header h1 {
+        font-size: 2.2rem;
+      }
+    }
+  
+  
